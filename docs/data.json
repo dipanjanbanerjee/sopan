@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -148,7 +148,8 @@
    "deadline": "2026-12-02",
    "found": "2026-11-20",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "academicjobsonline.org/ajo/jobs/33473",
@@ -178,7 +179,8 @@
    "deadline": "2026-12-02",
    "found": "2026-11-19",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTR753",
@@ -258,7 +260,8 @@
    "deadline": "2026-12-02",
    "found": "2026-11-18",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTQ938",

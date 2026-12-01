@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,26 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTU098",
+   "url": "https://www.jobs.ac.uk/job/DTU098/phd-studentship-illuminated-ion-sources-for-isotopic-purification-and-nuclear-structure-studies",
+   "title": "PhD Studentship - Illuminated Ion Sources for Isotopic Purification and Nuclear Structure Studies",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-31",
+   "found": "2026-12-01",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTP761",
+   "url": "https://www.jobs.ac.uk/job/DTP761/fully-funded-4-year-phds-in-secure-networks-ai-and-cybersecurity",
+   "title": "Fully Funded 4-Year PhDs in Secure Networks, AI & Cybersecurity",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-26",
+   "found": "2026-12-01",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTS643",
    "url": "https://www.jobs.ac.uk/job/DTS643/phd-studentship-machine-learning-and-uncertainty-quantification-for-complex-scientific-systems",
@@ -612,17 +632,6 @@
    "found": "2026-11-06",
    "field": "Condensed matter",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTN743",
-   "url": "https://www.jobs.ac.uk/job/DTN743/phd-studentship-nonlinear-waves-on-liquid-cylinders",
-   "title": "PhD Studentship: Nonlinear waves on liquid cylinders",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-11-30",
-   "found": "2026-11-06",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.timeshighereducation.com/unijobs/listing/417454",

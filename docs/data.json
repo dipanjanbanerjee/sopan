@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,26 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTU903",
+   "url": "https://www.jobs.ac.uk/job/DTU903/phd-studentship-synthesis-characterisation-and-or-modelling-of-hydrogen-storage-materials",
+   "title": "PhD Studentship: Synthesis, Characterisation, and/or Modelling of Hydrogen Storage Materials",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-02",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTU468",
+   "url": "https://www.jobs.ac.uk/job/DTU468/phd-studentship-developing-thermal-barrier-coatings-for-aero-engine-applications",
+   "title": "PhD Studentship - Developing Thermal Barrier Coatings for Aero-engine Applications",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-31",
+   "found": "2026-12-02",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTU098",
    "url": "https://www.jobs.ac.uk/job/DTU098/phd-studentship-illuminated-ion-sources-for-isotopic-purification-and-nuclear-structure-studies",

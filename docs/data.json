@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,56 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTV436",
+   "url": "https://www.jobs.ac.uk/job/DTV436/phd-studentship-post-quantum-primitives-for-secure-multi-user-cloud-storage",
+   "title": "PhD Studentship: Post-quantum primitives for secure multi-user cloud storage",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-17",
+   "found": "2026-12-03",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV647",
+   "url": "https://www.jobs.ac.uk/job/DTV647/phd-in-chemical-engineering-multiscale-modelling-and-optimisation-of-alkaline-water-electrolysers-for-improved-performance-and-durability",
+   "title": "PhD in Chemical Engineering: Multiscale Modelling and Optimisation of Alkaline Water Electrolysers for Improved Performance and Durability",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-21",
+   "found": "2026-12-03",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV653",
+   "url": "https://www.jobs.ac.uk/job/DTV653/phd-studentship-integrating-experimental-advances-with-machine-learning-for-digital-transformation-in-materials-performance-evaluation-and-structural-integrity",
+   "title": "PhD Studentship: Integrating Experimental Advances with Machine Learning for Digital Transformation in Materials Performance Evaluation and Structural Integrity",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-15",
+   "found": "2026-12-03",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV154",
+   "url": "https://www.jobs.ac.uk/job/DTV154/phd-studentship-beyond-quasi-circular-binaries-gravitational-waveform-models-with-generic-spins-and-eccentricity",
+   "title": "PhD Studentship: Beyond Quasi-Circular Binaries Gravitational Waveform Models with Generic Spins and Eccentricity",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-11",
+   "found": "2026-12-03",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV481",
+   "url": "https://www.jobs.ac.uk/job/DTV481/phd-studentship-epsrc-idla-studentship-fusion-of-multi-modal-data-in-nonlinear-system-modelling-by-using-machine-learning-techniques",
+   "title": "PhD Studentship: EPSRC IDLA Studentship - Fusion of Multi-Modal Data in Nonlinear System Modelling by using Machine Learning techniques",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-28",
+   "found": "2026-12-03",
+   "field": "Plasma & fusion",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTU903",
    "url": "https://www.jobs.ac.uk/job/DTU903/phd-studentship-synthesis-characterisation-and-or-modelling-of-hydrogen-storage-materials",
@@ -181,17 +231,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTS304",
-   "url": "https://www.jobs.ac.uk/job/DTS304/phd-studentship-tensegrity-engineering-for-nonlinear-shape-shifting-and-embodied-locomanipulation",
-   "title": "PhD Studentship: Tensegrity Engineering for Nonlinear Shape-shifting and Embodied Locomanipulation",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-02",
-   "found": "2026-11-20",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "academicjobsonline.org/ajo/jobs/33473",
    "url": "https://academicjobsonline.org/ajo/jobs/33473",
    "title": "Trinity College Dublin , MaScAmp [ ] Expression of interest for ERC-funded PhD position",
@@ -210,17 +249,6 @@
    "found": "2026-11-20",
    "field": "Astronomy",
    "region": "India"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTR743",
-   "url": "https://www.jobs.ac.uk/job/DTR743/phd-studentship-animal-behaviour-how-urban-living-shapes-reproductive-decisions-and-success-in-gulls",
-   "title": "PhD Studentship: Animal Behaviour: How Urban Living Shapes Reproductive Decisions and Success in Gulls",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-02",
-   "found": "2026-11-19",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTR753",
@@ -250,7 +278,8 @@
    "deadline": "2026-12-06",
    "found": "2026-11-19",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP780",
@@ -270,7 +299,8 @@
    "deadline": "2026-12-06",
    "found": "2026-11-19",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP360",
@@ -291,17 +321,6 @@
    "found": "2026-11-18",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTR465",
-   "url": "https://www.jobs.ac.uk/job/DTR465/phd-studentship-research-studentship-in-computational-fracture-mechanics",
-   "title": "PhD Studentship: Research Studentship in Computational Fracture Mechanics",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-02",
-   "found": "2026-11-18",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTQ938",

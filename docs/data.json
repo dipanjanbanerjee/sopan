@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,26 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTV677",
+   "url": "https://www.jobs.ac.uk/job/DTV677/phd-studentship-from-synchrotrons-to-supercomputers-revealing-chemical-bonding-in-actinide-materials-a-fully-funded-phd-jointly-hosted-by-the-university-of-manchester-and-diamond-light-source",
+   "title": "PhD Studentship - From Synchrotrons to Supercomputers: Revealing Chemical Bonding in Actinide Materials - A fully funded PhD jointly hosted by the University of Manchester and Diamond Light Source",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-05",
+   "found": "2026-12-04",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV840",
+   "url": "https://www.jobs.ac.uk/job/DTV840/phd-studentship-examining-the-shape-of-proton-rich-nuclei",
+   "title": "PhD Studentship - Examining the Shape of Proton-rich Nuclei",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-04",
+   "field": "Astronomy",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTV436",
    "url": "https://www.jobs.ac.uk/job/DTV436/phd-studentship-post-quantum-primitives-for-secure-multi-user-cloud-storage",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,86 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTW044",
+   "url": "https://www.jobs.ac.uk/job/DTW044/phd-studentship-dynamic-thz-wavefront-shaping-using-3d-photo-activated-metamaterials-industrial-phd-in-physics-fully-funded-studentship-with-enhanced-stipend",
+   "title": "PhD Studentship: Dynamic THz Wavefront Shaping Using 3D Photo-Activated Metamaterials – Industrial PhD in Physics (Fully-Funded Studentship with Enhanced Stipend)",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2026-12-18",
+   "found": "2026-12-05",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW168",
+   "url": "https://www.jobs.ac.uk/job/DTW168/phd-studentship-building-heterogenous-quantum-dotatom-repeaters-photon-generation-storage-and-conversion-for-quantum-networks",
+   "title": "PhD Studentship: Building Heterogenous Quantum-dot–atom Repeaters: Photon Generation, Storage and Conversion for Quantum Networks",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-08-31",
+   "found": "2026-12-05",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV164",
+   "url": "https://www.jobs.ac.uk/job/DTV164/phd-studentship-optical-pump-terahertz-probe-near-field-microscopy-and-space-time-metasurfaces",
+   "title": "PhD Studentship: Optical-pump TeraHertz-probe Near-field Microscopy and Space-time Metasurfaces",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-15",
+   "found": "2026-12-05",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV171",
+   "url": "https://www.jobs.ac.uk/job/DTV171/phd-studentship-underpinning-biological-macromolecule-science-with-terahertz-and-infrared-waves",
+   "title": "PhD Studentship: Underpinning Biological Macromolecule Science with Terahertz and Infrared Waves",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-15",
+   "found": "2026-12-05",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW323",
+   "url": "https://www.jobs.ac.uk/job/DTW323/phd-studentship-understanding-manchesters-community-based-physical-activity-programmes-a-longitudinal-mixed-methods-evaluation",
+   "title": "PhD Studentship - Understanding Manchester’s Community-Based Physical Activity Programmes: A Longitudinal Mixed-Methods Evaluation",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-03",
+   "found": "2026-12-05",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW113",
+   "url": "https://www.jobs.ac.uk/job/DTW113/phd-studentship-classifying-and-modifying-cognitive-states",
+   "title": "PhD Studentship: Classifying and modifying cognitive states",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-03",
+   "found": "2026-12-05",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTV183",
+   "url": "https://www.jobs.ac.uk/job/DTV183/phd-studentship-suppressing-incoherent-scatter-in-thz-communications",
+   "title": "PhD Studentship: Suppressing Incoherent Scatter in THz Communications",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-15",
+   "found": "2026-12-05",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW330",
+   "url": "https://www.jobs.ac.uk/job/DTW330/phd-studentship-creatine-based-nutritional-strategies-to-enhance-cognitive-resilience-during-physiological-stress",
+   "title": "PhD Studentship - Creatine-Based Nutritional Strategies to Enhance Cognitive Resilience During Physiological Stress",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-03",
+   "found": "2026-12-05",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTV677",
    "url": "https://www.jobs.ac.uk/job/DTV677/phd-studentship-from-synchrotrons-to-supercomputers-revealing-chemical-bonding-in-actinide-materials-a-fully-funded-phd-jointly-hosted-by-the-university-of-manchester-and-diamond-light-source",

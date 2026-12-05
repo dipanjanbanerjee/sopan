@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -248,7 +248,8 @@
    "deadline": "2026-12-09",
    "found": "2026-11-20",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS103",
@@ -258,7 +259,8 @@
    "deadline": "2026-12-09",
    "found": "2026-11-20",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS090",
@@ -268,7 +270,8 @@
    "deadline": "2026-12-09",
    "found": "2026-11-20",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS119",
@@ -278,7 +281,8 @@
    "deadline": "2026-12-09",
    "found": "2026-11-20",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTR651",

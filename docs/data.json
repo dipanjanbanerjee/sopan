@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -375,17 +375,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTR690",
-   "url": "https://www.jobs.ac.uk/job/DTR690/human-geography-fully-funded-phd-scholarship-in-the-esrc-welsh-graduate-school-for-the-social-sciences-wgsss-human-geography",
-   "title": "Human Geography: Fully Funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences (WGSSS) - Human Geography",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-06",
-   "found": "2026-11-19",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "www.jobs.ac.uk/job/DTP780",
    "url": "https://www.jobs.ac.uk/job/DTP780/phd-studentship-whats-the-worst-that-can-happen-stress-testing-coupled-meteorological-hydrological-models-for-manchester",
    "title": "PhD Studentship - What’s the Worst that can Happen? Stress-testing Coupled Meteorological - Hydrological Models for Manchester",
@@ -394,17 +383,6 @@
    "found": "2026-11-19",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTR733",
-   "url": "https://www.jobs.ac.uk/job/DTR733/sports-and-exercise-science-fully-funded-phd-scholarship-in-the-esrc-welsh-graduate-school-for-the-social-sciences",
-   "title": "Sports and Exercise Science: Fully Funded PhD Scholarship in the ESRC Welsh Graduate School for the Social Sciences",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-06",
-   "found": "2026-11-19",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP360",

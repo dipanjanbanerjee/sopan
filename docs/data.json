@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,96 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTX034",
+   "url": "https://www.jobs.ac.uk/job/DTX034/phd-studentship-in-stellar-astrophysics-bridging-mhd-simulations-and-space-telescope-observations-of-stellar-interiors",
+   "title": "PhD studentship in Stellar Astrophysics – Bridging MHD Simulations and Space-telescope Observations of Stellar Interiors",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-01",
+   "found": "2026-12-09",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX097",
+   "url": "https://www.jobs.ac.uk/job/DTX097/phd-studentship-impacts-from-the-space-radiation-environment",
+   "title": "PhD Studentship: Impacts from the Space Radiation Environment",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-03-04",
+   "found": "2026-12-09",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX128",
+   "url": "https://www.jobs.ac.uk/job/DTX128/phd-studentship-in-mechanical-engineering-solid-particle-erosion-in-aero-engine-flows-from-particle-transport-to-surface-damage",
+   "title": "PhD Studentship in Mechanical Engineering - Solid Particle Erosion in Aero-Engine Flows: From Particle Transport to Surface Damage",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-17",
+   "found": "2026-12-09",
+   "field": "Particle & nuclear",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX228",
+   "url": "https://www.jobs.ac.uk/job/DTX228/phd-studentship-in-electrical-and-electronic-engineering-energy-proportional-signal-acquisition-for-spaceborne-rf-sensing",
+   "title": "PhD studentship in Electrical and Electronic Engineering – Energy-Proportional Signal Acquisition for Spaceborne RF Sensing",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-17",
+   "found": "2026-12-09",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW162",
+   "url": "https://www.jobs.ac.uk/job/DTW162/phd-studentship-understanding-the-largest-structures-in-the-universe",
+   "title": "PhD Studentship: Understanding the Largest Structures in the Universe",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-03",
+   "found": "2026-12-09",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX006",
+   "url": "https://www.jobs.ac.uk/job/DTX006/phd-studentship-understanding-the-fundamentals-of-material-corrosion-from-bio-feedstock-processing-using-atomistic-modelling",
+   "title": "PhD Studentship: Understanding the Fundamentals of Material Corrosion from Bio-feedstock Processing using Atomistic Modelling",
+   "source": "jobs.ac.uk Physics",
+   "deadline": null,
+   "found": "2026-12-09",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX102",
+   "url": "https://www.jobs.ac.uk/job/DTX102/phd-studentship-distributed-passive-radar-imaging-using-satellite-illuminators-of-opportunity",
+   "title": "PhD Studentship: Distributed Passive Radar Imaging Using Satellite Illuminators of Opportunity",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-04",
+   "found": "2026-12-09",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW837",
+   "url": "https://www.jobs.ac.uk/job/DTW837/epsrc-dla-studentship-atomistically-informed-modelling-of-multiphase-detonation",
+   "title": "EPSRC DLA Studentship - Atomistically-informed Modelling of Multiphase Detonation",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-15",
+   "found": "2026-12-09",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX213",
+   "url": "https://www.jobs.ac.uk/job/DTX213/phd-studentship-in-artificial-intelligence-small-models-smart-satellites-efficient-vision-language-ai-for-earth-observation",
+   "title": "PhD Studentship in Artificial Intelligence – Small Models, Smart Satellites: Efficient Vision-Language AI for Earth Observation",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-17",
+   "found": "2026-12-09",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTW740",
    "url": "https://www.jobs.ac.uk/job/DTW740/phd-studentship-female-specific-responses-to-creatine-supplementation-cognition-cerebrovascular-function-and-physical-performance",

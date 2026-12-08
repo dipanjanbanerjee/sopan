@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,46 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTW740",
+   "url": "https://www.jobs.ac.uk/job/DTW740/phd-studentship-female-specific-responses-to-creatine-supplementation-cognition-cerebrovascular-function-and-physical-performance",
+   "title": "PhD Studentship: Female-Specific Responses to Creatine Supplementation: Cognition, Cerebrovascular Function and Physical Performance",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-03",
+   "found": "2026-12-08",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW851",
+   "url": "https://www.jobs.ac.uk/job/DTW851/phd-studentship-in-stellar-astrophysics-next-generation-stellar-evolution-models-for-binary-asteroseismology",
+   "title": "PhD studentship in Stellar Astrophysics - Next Generation Stellar Evolution Models for Binary Asteroseismology",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-01",
+   "found": "2026-12-08",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW831",
+   "url": "https://www.jobs.ac.uk/job/DTW831/epsrc-dla-studentship-ai-driven-design-of-robust-genetic-circuits",
+   "title": "EPSRC DLA Studentship - AI-Driven Design of Robust Genetic Circuits",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-28",
+   "found": "2026-12-08",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTW817",
+   "url": "https://www.jobs.ac.uk/job/DTW817/epsrc-idla-studentship-with-uk-atomic-energy-authority-ukaea-recurrent-neural-operator-a-foundation-model-for-constitutive-description-of-solids",
+   "title": "EPSRC IDLA Studentship with UK Atomic Energy Authority (UKAEA) - Recurrent Neural Operator++: A Foundation Model for Constitutive Description of Solids",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-05-13",
+   "found": "2026-12-08",
+   "field": "Engineering",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTW627",
    "url": "https://www.jobs.ac.uk/job/DTW627/phd-studentship-understanding-the-comorbidity-of-psychiatric-and-cardiometabolic-conditions-and-how-genes-and-environment-shape-it",

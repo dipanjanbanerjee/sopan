@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,56 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTX796",
+   "url": "https://www.jobs.ac.uk/job/DTX796/phd-studentship-fit-for-function-evidence-aware-digital-twins-for-clinical-spaces-under-equipment-heat-and-service-change",
+   "title": "PhD Studentship: Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces under Equipment, Heat and Service Change",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-05",
+   "found": "2026-12-10",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX804",
+   "url": "https://www.jobs.ac.uk/job/DTX804/phd-studentship-embodied-peacebuilding-transforming-symbolic-violence-through-somatic-and-symbolic-reparations-using-decolonial-methodologies",
+   "title": "PhD Studentship: Embodied Peacebuilding: Transforming Symbolic Violence through Somatic and Symbolic Reparations, using Decolonial Methodologies",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-05",
+   "found": "2026-12-10",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTX816",
+   "url": "https://www.jobs.ac.uk/job/DTX816/phd-studentship-event-based-neuromorphic-sensing-for-home-mobility-measurement",
+   "title": "PhD Studentship: Event-Based Neuromorphic Sensing for Home Mobility Measurement",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-05",
+   "found": "2026-12-10",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "recruitment.eso.org/jobs/2026_0090",
+   "url": "https://recruitment.eso.org/jobs/2026_0090",
+   "title": "Atmospheric Optical Turbulence & Site Characterization Student",
+   "source": "ESO",
+   "deadline": null,
+   "found": "2026-12-10",
+   "field": "Optics & photonics",
+   "region": "Europe"
+  },
+  {
+   "id": "academicjobsonline.org/ajo/jobs/33646",
+   "url": "https://academicjobsonline.org/ajo/jobs/33646",
+   "title": "Technische Universität München , Physik-Department T30f [ ] PHD in particle theory",
+   "source": "AcademicJobsOnline Physics",
+   "deadline": null,
+   "found": "2026-12-10",
+   "field": "Particle & nuclear",
+   "region": "Worldwide"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTX034",
    "url": "https://www.jobs.ac.uk/job/DTX034/phd-studentship-in-stellar-astrophysics-bridging-mhd-simulations-and-space-telescope-observations-of-stellar-interiors",
@@ -431,50 +481,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTS098",
-   "url": "https://www.jobs.ac.uk/job/DTS098/phd-studentship-decoding-charge-dynamics-in-triboelectric-nanogenerators-with-physics-informed-neural-networks",
-   "title": "PhD Studentship: Decoding Charge Dynamics in Triboelectric Nanogenerators with Physics-Informed Neural Networks",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-09",
-   "found": "2026-11-20",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTS103",
-   "url": "https://www.jobs.ac.uk/job/DTS103/phd-studentship-open-quantum-batteries-via-time-fractional-dynamics",
-   "title": "PhD Studentship: Open Quantum Batteries via Time-Fractional Dynamics",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-09",
-   "found": "2026-11-20",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTS090",
-   "url": "https://www.jobs.ac.uk/job/DTS090/phd-studentship-accessing-the-nonlinear-regime-by-coupling-graphene-resonators-with-superconducting-circuits",
-   "title": "PhD Studentship: Accessing the Nonlinear Regime by Coupling Graphene Resonators with Superconducting Circuits",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-09",
-   "found": "2026-11-20",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTS119",
-   "url": "https://www.jobs.ac.uk/job/DTS119/phd-studentship-nanoquakes-for-pressure-sensing",
-   "title": "PhD Studentship: Nanoquakes for Pressure Sensing",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-09",
-   "found": "2026-11-20",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "www.jobs.ac.uk/job/DTR651",
    "url": "https://www.jobs.ac.uk/job/DTR651/funded-phd-studentships-at-portsmouth-2027-entry",
    "title": "Funded PhD Studentships at Portsmouth (2027 Entry)",
@@ -792,7 +798,8 @@
    "deadline": "2026-12-13",
    "found": "2026-11-12",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTO484",

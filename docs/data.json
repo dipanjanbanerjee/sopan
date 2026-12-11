@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,96 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTY187",
+   "url": "https://www.jobs.ac.uk/job/DTY187/phd-studentship-revealing-the-histories-of-milky-way-like-galaxies-from-their-outer-discs",
+   "title": "PhD Studentship: Revealing the histories of Milky-Way-like galaxies from their outer discs",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-29",
+   "found": "2026-12-11",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY182",
+   "url": "https://www.jobs.ac.uk/job/DTY182/phd-studentship-advanced-quantum-sensing-for-heterogeneous-photocatalysis-monitoring",
+   "title": "PhD Studentship: Advanced Quantum Sensing for Heterogeneous Photocatalysis Monitoring.",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-04",
+   "found": "2026-12-11",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY335",
+   "url": "https://www.jobs.ac.uk/job/DTY335/phd-studentship-physics-informed-neural-operators-for-unsteady-turbomachinery-flows",
+   "title": "PhD Studentship: Physics-Informed Neural Operators for Unsteady Turbomachinery Flows",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-03-11",
+   "found": "2026-12-11",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY415",
+   "url": "https://www.jobs.ac.uk/job/DTY415/phd-studentship-quantum-gravity-sensors-for-mapping-buried-infrastructure",
+   "title": "PhD Studentship: Quantum Gravity Sensors for Mapping Buried Infrastructure",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-27",
+   "found": "2026-12-11",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY171",
+   "url": "https://www.jobs.ac.uk/job/DTY171/phd-studentship-galactic-archaeology-with-carbon-enhanced-metal-poor-stars",
+   "title": "PhD Studentship: Galactic Archaeology with Carbon-Enhanced Metal-Poor Stars",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-29",
+   "found": "2026-12-11",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY373",
+   "url": "https://www.jobs.ac.uk/job/DTY373/phd-studentship-red-avenue-foundation-scholarship-droplet-impact-dynamics-at-complex-interfaces",
+   "title": "PhD Studentship: Red Avenue Foundation Scholarship: Droplet Impact Dynamics at Complex Interfaces",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-01",
+   "found": "2026-12-11",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY348",
+   "url": "https://www.jobs.ac.uk/job/DTY348/phd-studentship-data-driven-modelling-and-control-of-turbulence-generated-noise",
+   "title": "PhD Studentship: Data-driven modelling and control of turbulence-generated noise",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-11",
+   "found": "2026-12-11",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY364",
+   "url": "https://www.jobs.ac.uk/job/DTY364/phd-studentship-silent-owl-flight-noise-generation-by-turbulent-flows-over-flexible-aerofoil-trailing-edge",
+   "title": "PhD Studentship: Silent Owl Flight: Noise Generation by Turbulent Flows over Flexible Aerofoil Trailing Edge",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-11",
+   "found": "2026-12-11",
+   "field": "Engineering",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTY409",
+   "url": "https://www.jobs.ac.uk/job/DTY409/phd-studentship-materials-for-extreme-environments-in-next-generation-energy-systems-fusion-and-beyond",
+   "title": "PhD Studentship: Materials for extreme environments in next-generation energy systems fusion and beyond",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-15",
+   "found": "2026-12-11",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTX796",
    "url": "https://www.jobs.ac.uk/job/DTX796/phd-studentship-fit-for-function-evidence-aware-digital-twins-for-clinical-spaces-under-equipment-heat-and-service-change",

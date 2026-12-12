@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,16 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "academicjobsonline.org/ajo/jobs/33667",
+   "url": "https://academicjobsonline.org/ajo/jobs/33667",
+   "title": "University of Geneva , Cosmology group [ ] PhD position in cosmology",
+   "source": "AcademicJobsOnline Physics",
+   "deadline": null,
+   "found": "2026-12-12",
+   "field": "Astronomy",
+   "region": "Worldwide"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTY187",
    "url": "https://www.jobs.ac.uk/job/DTY187/phd-studentship-revealing-the-histories-of-milky-way-like-galaxies-from-their-outer-discs",
@@ -608,7 +618,8 @@
    "deadline": "2026-12-15",
    "found": "2026-11-20",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS208",

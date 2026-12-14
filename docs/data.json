@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,16 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTY793",
+   "url": "https://www.jobs.ac.uk/job/DTY793/phd-studentship-multimodal-agentic-ai-for-trustworthy-healthcare",
+   "title": "PhD Studentship - Multimodal Agentic AI for Trustworthy Healthcare",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-19",
+   "found": "2026-12-14",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "academicjobsonline.org/ajo/jobs/33667",
    "url": "https://academicjobsonline.org/ajo/jobs/33667",
@@ -890,17 +900,6 @@
    "found": "2026-11-12",
    "field": "Engineering",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTO944",
-   "url": "https://www.jobs.ac.uk/job/DTO944/phd-studentships-in-engineering-solutions-for-antimicrobial-resistance-fully-funded-four-year",
-   "title": "PhD Studentships in Engineering Solutions for Antimicrobial Resistance (Fully funded/ Four-Year)",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-13",
-   "found": "2026-11-12",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTO484",

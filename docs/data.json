@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,56 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTZ044",
+   "url": "https://www.jobs.ac.uk/job/DTZ044/phd-studentship-quantum-benchmark-and-readout-error-correction-towards-utility",
+   "title": "PhD Studentship: Quantum Benchmark and Readout Error Correction towards utility",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2026-12-22",
+   "found": "2026-12-16",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ048",
+   "url": "https://www.jobs.ac.uk/job/DTZ048/phd-studentship-generalised-alvarez-metasurfaces-electrically-tunable-optics-from-sliding-phase-profiles-industrial-phd-in-physics-fully-funded-studentship-with-enhanced-stipend",
+   "title": "PhD Studentship: Generalised Alvarez Metasurfaces: Electrically Tunable Optics from Sliding Phase Profiles – Industrial PhD in Physics (Fully-Funded Studentship with Enhanced Stipend)",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-31",
+   "found": "2026-12-16",
+   "field": "Optics & photonics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ241",
+   "url": "https://www.jobs.ac.uk/job/DTZ241/phd-studentship-imaging-the-molecular-architecture-of-membrane-polymers-for-sustainable-energy",
+   "title": "PhD Studentship: Imaging the Molecular Architecture of Membrane Polymers for Sustainable Energy",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-31",
+   "found": "2026-12-16",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ249",
+   "url": "https://www.jobs.ac.uk/job/DTZ249/imaging-the-molecular-origins-of-function-in-organic-electronic-materials",
+   "title": "Imaging the Molecular Origins of Function in Organic Electronic Materials",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-01-31",
+   "found": "2026-12-16",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ036",
+   "url": "https://www.jobs.ac.uk/job/DTZ036/phd-studentship-materials-and-devices-for-next-generation-sustainable-large-area-electronics",
+   "title": "PhD Studentship - Materials and Devices for Next-generation Sustainable Large-area Electronics",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-04-30",
+   "found": "2026-12-16",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTY793",
    "url": "https://www.jobs.ac.uk/job/DTY793/phd-studentship-multimodal-agentic-ai-for-trustworthy-healthcare",
@@ -318,7 +368,8 @@
    "deadline": "2026-12-18",
    "found": "2026-12-09",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTX608",
@@ -398,7 +449,8 @@
    "deadline": "2026-12-18",
    "found": "2026-12-05",
    "field": "Condensed matter",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTW168",
@@ -619,17 +671,6 @@
    "found": "2026-11-20",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTS265",
-   "url": "https://www.jobs.ac.uk/job/DTS265/phd-studentship-epsrc-dla-collaborative-studentship-with-rolls-royce-operator-learning-for-creep-behaviour-of-nickel-based-superalloys",
-   "title": "PhD Studentship: EPSRC DLA Collaborative Studentship with Rolls-Royce - Operator learning for creep behaviour of nickel based superalloys",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-15",
-   "found": "2026-11-20",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS208",
@@ -869,7 +910,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-12",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP782",
@@ -899,7 +941,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-12",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTO484",
@@ -939,7 +982,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-11",
    "field": "Condensed matter",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP449",
@@ -949,7 +993,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-11",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "recruitment.eso.org/jobs/2026_0071",
@@ -969,7 +1014,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-11",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP026",
@@ -1029,7 +1075,8 @@
    "deadline": "2026-12-18",
    "found": "2026-11-10",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.timeshighereducation.com/unijobs/listing/417473",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,46 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DTZ544",
+   "url": "https://www.jobs.ac.uk/job/DTZ544/phd-studentship-phd-scholarship-silicon-carbide-power-devices-for-space-applications",
+   "title": "PhD Studentship: PhD Scholarship: Silicon carbide power devices for space applications",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-06-11",
+   "found": "2026-12-17",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ650",
+   "url": "https://www.jobs.ac.uk/job/DTZ650/phd-studentship-new-optical-single-molecule-tools-to-understand-protein-aggregation-in-parkinsons-disease",
+   "title": "PhD Studentship: New optical single-molecule tools to understand protein aggregation in Parkinson’s Disease",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-28",
+   "found": "2026-12-17",
+   "field": "Optics & photonics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ622",
+   "url": "https://www.jobs.ac.uk/job/DTZ622/phd-studentship-in-statistics-dynamic-statistical-modelling-of-endurance-sports",
+   "title": "PhD Studentship in Statistics: Dynamic Statistical Modelling of Endurance Sports",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-17",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DTZ638",
+   "url": "https://www.jobs.ac.uk/job/DTZ638/phd-studentship-advanced-manufacturing-and-materials-for-next-generation-electric-machines",
+   "title": "PhD Studentship: Advanced Manufacturing and Materials for Next-Generation Electric Machines",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-26",
+   "found": "2026-12-17",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTZ044",
    "url": "https://www.jobs.ac.uk/job/DTZ044/phd-studentship-quantum-benchmark-and-readout-error-correction-towards-utility",

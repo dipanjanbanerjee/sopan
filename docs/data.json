@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -88,7 +88,8 @@
    "deadline": "2026-12-22",
    "found": "2026-12-16",
    "field": "Astronomy",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTZ048",
@@ -421,17 +422,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTX607",
-   "url": "https://www.jobs.ac.uk/job/DTX607/phd-studentship-collaborative-epsrc-doctoral-landscape-award-scholarship-powering-the-future-terahertz-technology-for-next-generation-batteries",
-   "title": "PhD Studentship: Collaborative EPSRC Doctoral Landscape Award Scholarship: Powering the Future: Terahertz Technology for Next-Generation Batteries",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-12-09",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "www.jobs.ac.uk/job/DTX608",
    "url": "https://www.jobs.ac.uk/job/DTX608/phd-studentship-in-electrical-and-electronic-engineering-tapestry-plug-and-play-ai-for-cheaper-explainable-and-energy-efficient-chip-design",
    "title": "PhD Studentship in Electrical and Electronic Engineering – Tapestry: Plug-and-Play AI for Cheaper, Explainable and Energy-Efficient Chip Design",
@@ -500,17 +490,6 @@
    "found": "2026-12-07",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTW044",
-   "url": "https://www.jobs.ac.uk/job/DTW044/phd-studentship-dynamic-thz-wavefront-shaping-using-3d-photo-activated-metamaterials-industrial-phd-in-physics-fully-funded-studentship-with-enhanced-stipend",
-   "title": "PhD Studentship: Dynamic THz Wavefront Shaping Using 3D Photo-Activated Metamaterials – Industrial PhD in Physics (Fully-Funded Studentship with Enhanced Stipend)",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-18",
-   "found": "2026-12-05",
-   "field": "Condensed matter",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTW168",
@@ -963,17 +942,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTP743",
-   "url": "https://www.jobs.ac.uk/job/DTP743/phd-studentship-fse-phd-presidents-doctoral-scholarship-utis-and-the-menopause",
-   "title": "PhD Studentship - FSE PhD President's Doctoral Scholarship - UTIs and the Menopause",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-11-12",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "www.jobs.ac.uk/job/DTP782",
    "url": "https://www.jobs.ac.uk/job/DTP782/phd-studentship-centa-2027-b01-can-a-tree-remember-a-drought-understanding-the-mechanisms-of-tree-memory",
    "title": "PhD Studentship: CENTA 2027-B01 Can a tree remember a drought? Understanding the mechanisms of tree memory",
@@ -992,17 +960,6 @@
    "found": "2026-11-12",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP664",
-   "url": "https://www.jobs.ac.uk/job/DTP664/fse-phd-presidents-doctoral-scholarship-sensing-brca2-loss-synthetic-antibodies-for-precision-prostate-cancer-treatment",
-   "title": "FSE PhD President's Doctoral Scholarship: Sensing BRCA2 Loss: Synthetic Antibodies for Precision Prostate Cancer Treatment",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-11-12",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTO484",
@@ -1035,28 +992,6 @@
    "region": "UK"
   },
   {
-   "id": "www.jobs.ac.uk/job/DTP429",
-   "url": "https://www.jobs.ac.uk/job/DTP429/fse-phd-presidents-doctoral-scholarship-synthetic-polymers-to-stabilise-sensing-proteins-into-membrane-nanodiscs",
-   "title": "FSE PhD President's Doctoral Scholarship - Synthetic Polymers to Stabilise Sensing Proteins into Membrane Nanodiscs",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-11-11",
-   "field": "Condensed matter",
-   "region": "UK",
-   "reminded": true
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP449",
-   "url": "https://www.jobs.ac.uk/job/DTP449/fse-phd-presidents-doctoral-scholarship-novel-electronics-for-sensing-electrical-cellular-interactions",
-   "title": "FSE PhD President's Doctoral Scholarship: Novel electronics for sensing electrical-cellular interactions",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-11-11",
-   "field": "Engineering",
-   "region": "UK",
-   "reminded": true
-  },
-  {
    "id": "recruitment.eso.org/jobs/2026_0071",
    "url": "https://recruitment.eso.org/jobs/2026_0071",
    "title": "Engineering & Technology Studentship",
@@ -1065,17 +1000,6 @@
    "found": "2026-11-11",
    "field": "Engineering",
    "region": "Europe"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP501",
-   "url": "https://www.jobs.ac.uk/job/DTP501/fse-phd-presidents-doctoral-scholarship-treatment-planning-of-flash-delivery-of-cancer-therapy-with-focussed-very-high-energy-electron-beams",
-   "title": "FSE PhD President's Doctoral Scholarship: Treatment Planning of FLASH Delivery of Cancer Therapy with Focussed Very High Energy Electron Beams",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-18",
-   "found": "2026-11-11",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTP026",
@@ -1126,17 +1050,6 @@
    "found": "2026-11-10",
    "field": "Engineering",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP073",
-   "url": "https://www.jobs.ac.uk/job/DTP073/phd-studentship-automating-behavioural-observation-to-understand-the-effects-of-the-environment-on-health-fse-phd-presidents-doctoral-scholarship",
-   "title": "PhD Studentship - Automating Behavioural Observation to Understand the Effects of the Environment on Health - [FSE PhD President's Doctoral Scholarship]",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2026-12-18",
-   "found": "2026-11-10",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.timeshighereducation.com/unijobs/listing/417473",

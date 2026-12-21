@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,76 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DUA697",
+   "url": "https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
+   "title": "PhD Studentship: Designing the Future of Nuclear Graphite: From Advanced Reactor Materials to Sustainable Waste Management",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-03-02",
+   "found": "2026-12-22",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUA721",
+   "url": "https://www.jobs.ac.uk/job/DUA721/phd-studentship-gravitational-wave-recoil-and-massive-black-hole-spins-preparing-for-lisa-with-euclid",
+   "title": "PhD Studentship: Gravitational wave recoil and massive black hole spins: preparing for LISA with Euclid",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-12",
+   "found": "2026-12-22",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUA746",
+   "url": "https://www.jobs.ac.uk/job/DUA746/phd-studentship-measuring-the-milky-ways-deforming-dark-matter-halo-with-stellar-streams",
+   "title": "PhD Studentship: Measuring the Milky Way’s deforming dark matter halo with stellar streams",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-12",
+   "found": "2026-12-22",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB038",
+   "url": "https://www.jobs.ac.uk/job/DUB038/phd-studentship-modelling-of-powder-milling-and-mixing-processes-for-nuclear-waste-ceramic",
+   "title": "PhD Studentship - Modelling of Powder Milling and Mixing Processes for Nuclear Waste Ceramic",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-03-12",
+   "found": "2026-12-22",
+   "field": "Particle & nuclear",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUA919",
+   "url": "https://www.jobs.ac.uk/job/DUA919/phd-studentship-what-do-you-call-a-place-that-isnt-there-anymore-language-and-landscape-in-the-context-of-rapid-coastal-change",
+   "title": "PhD Studentship - What Do You Call a Place That Isn’t There Anymore? Language and Landscape in the Context of Rapid Coastal Change",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-22",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUA916",
+   "url": "https://www.jobs.ac.uk/job/DUA916/phd-studentship-between-tank-and-tide-water-literature-and-the-shaping-of-sri-lanka",
+   "title": "PhD Studentship - Between Tank and Tide: Water, Literature, and the Shaping of Sri Lanka",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-22",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUA944",
+   "url": "https://www.jobs.ac.uk/job/DUA944/phd-studentship-what-makes-a-flood-resilient-home-co-creating-community-understandings-of-successful-property-flood-resilience",
+   "title": "PhD Studentship - What Makes a Flood Resilient Home? Co-creating Community Understandings of Successful Property Flood Resilience",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-22",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DTZ871",
    "url": "https://www.jobs.ac.uk/job/DTZ871/phd-studentship-beyond-petawatt-relativistic-plasma-optics-attosecond-science-and-the-quantum-vacuum",

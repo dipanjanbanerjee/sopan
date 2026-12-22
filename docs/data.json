@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,66 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DUB249",
+   "url": "https://www.jobs.ac.uk/job/DUB249/phd-studentship-next-generation-optical-fibre-sensing-for-reliable-water-quality-monitoring",
+   "title": "PhD Studentship - Next-Generation Optical Fibre Sensing for Reliable Water Quality Monitoring",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-26",
+   "found": "2026-12-23",
+   "field": "Optics & photonics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB348",
+   "url": "https://www.jobs.ac.uk/job/DUB348/phd-studentship-in-computer-science-quantum-inspired-models-of-context-dependent-behaviours",
+   "title": "PhD studentship in Computer Science: Quantum-Inspired Models of Context-Dependent Behaviours",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-20",
+   "found": "2026-12-23",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB287",
+   "url": "https://www.jobs.ac.uk/job/DUB287/phd-studentship-noise-resilient-quantum-control-of-two-dimensional-spin-arrays",
+   "title": "PhD Studentship: Noise-Resilient Quantum Control of Two-Dimensional Spin Arrays",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": null,
+   "found": "2026-12-23",
+   "field": "Quantum",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB354",
+   "url": "https://www.jobs.ac.uk/job/DUB354/phd-studentship-in-computer-science-modelling-healthy-brain-structure-to-find-abnormalities-on-mri-scans-using-deep-learning",
+   "title": "PhD Studentship in Computer Science: Modelling Healthy Brain Structure to find Abnormalities on MRI Scans using Deep Learning",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-20",
+   "found": "2026-12-23",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB362",
+   "url": "https://www.jobs.ac.uk/job/DUB362/phd-studentship-reconstructing-wilk-chimpanzees-in-3d-to-assess-body-size-and-condition",
+   "title": "PhD Studentship: Reconstructing Wilk Chimpanzees in 3D to Assess Body Size and Condition",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-28",
+   "found": "2026-12-23",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB363",
+   "url": "https://www.jobs.ac.uk/job/DUB363/phd-studentship-co-developing-and-evaluating-a-culturally-tailored-community-led-programme-to-reduce-health-inequalities",
+   "title": "PhD Studentship: Co-developing and Evaluating a Culturally Tailored, Community-led Programme to Reduce Health Inequalities.",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-03-26",
+   "found": "2026-12-23",
+   "field": "Physics",
+   "region": "UK"
+  },
   {
    "id": "www.jobs.ac.uk/job/DUA697",
    "url": "https://www.jobs.ac.uk/job/DUA697/phd-studentship-designing-the-future-of-nuclear-graphite-from-advanced-reactor-materials-to-sustainable-waste-management",
@@ -189,17 +249,6 @@
    "found": "2026-12-17",
    "field": "Condensed matter",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTZ044",
-   "url": "https://www.jobs.ac.uk/job/DTZ044/phd-studentship-quantum-benchmark-and-readout-error-correction-towards-utility",
-   "title": "PhD Studentship: Quantum Benchmark and Readout Error Correction towards utility",
-   "source": "jobs.ac.uk PhD studentships",
-   "deadline": "2026-12-22",
-   "found": "2026-12-16",
-   "field": "Astronomy",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTZ048",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -40,6 +40,66 @@
   "watching": 12
  },
  "items": [
+  {
+   "id": "www.jobs.ac.uk/job/DUB788",
+   "url": "https://www.jobs.ac.uk/job/DUB788/phd-studentship-interacting-electrons-and-spin-orbit-coupling",
+   "title": "PhD Studentship: Interacting Electrons and Spin-Orbit Coupling",
+   "source": "jobs.ac.uk PhD studentships",
+   "deadline": "2027-02-20",
+   "found": "2026-12-24",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB596",
+   "url": "https://www.jobs.ac.uk/job/DUB596/phd-programme-studentship-10422",
+   "title": "PhD Programme Studentship (10422)",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-31",
+   "found": "2026-12-24",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB728",
+   "url": "https://www.jobs.ac.uk/job/DUB728/phd-studentship-development-of-a-universal-reference-electrode-for-electrochemical-devices",
+   "title": "PhD Studentship: Development of a Universal Reference Electrode for Electrochemical Devices",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-01-24",
+   "found": "2026-12-24",
+   "field": "Physics",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB745",
+   "url": "https://www.jobs.ac.uk/job/DUB745/phd-in-computational-mechanics-and-data-driven-modelling-of-composite-materials",
+   "title": "PhD in Computational Mechanics and Data-Driven Modelling of Composite Materials",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-06-23",
+   "found": "2026-12-24",
+   "field": "Condensed matter",
+   "region": "UK"
+  },
+  {
+   "id": "www.jobs.ac.uk/job/DUB780",
+   "url": "https://www.jobs.ac.uk/job/DUB780/phd-in-developing-methods-to-control-gas-phase-ionmolecule-reactions-at-low-collision-energies",
+   "title": "PhD in Developing Methods to Control Gas-Phase Ion–Molecule Reactions at Low Collision Energies",
+   "source": "jobs.ac.uk Physics",
+   "deadline": "2027-02-27",
+   "found": "2026-12-24",
+   "field": "Astronomy",
+   "region": "UK"
+  },
+  {
+   "id": "academicjobsonline.org/ajo/jobs/33743",
+   "url": "https://academicjobsonline.org/ajo/jobs/33743",
+   "title": "Three PhD Positions in Theoretical Physics",
+   "source": "AcademicJobsOnline Physics",
+   "deadline": null,
+   "found": "2026-12-24",
+   "field": "Physics",
+   "region": "Worldwide"
+  },
   {
    "id": "www.jobs.ac.uk/job/DUB249",
    "url": "https://www.jobs.ac.uk/job/DUB249/phd-studentship-next-generation-optical-fibre-sensing-for-reliable-water-quality-monitoring",

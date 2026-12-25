@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -368,7 +368,8 @@
    "deadline": "2026-12-29",
    "found": "2026-12-16",
    "field": "Condensed matter",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTZ468",

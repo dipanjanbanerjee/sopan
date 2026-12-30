@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -578,7 +578,8 @@
    "deadline": "2027-01-03",
    "found": "2026-12-09",
    "field": "Engineering",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTX006",
@@ -668,7 +669,8 @@
    "deadline": "2027-01-03",
    "found": "2026-12-08",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTW851",
@@ -748,7 +750,8 @@
    "deadline": "2027-01-03",
    "found": "2026-12-05",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTW113",
@@ -758,7 +761,8 @@
    "deadline": "2027-01-03",
    "found": "2026-12-05",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTV183",
@@ -778,7 +782,8 @@
    "deadline": "2027-01-03",
    "found": "2026-12-05",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTV677",
@@ -928,7 +933,8 @@
    "deadline": "2027-01-03",
    "found": "2026-11-20",
    "field": "Physics",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTS208",

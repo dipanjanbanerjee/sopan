@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -408,7 +408,8 @@
    "deadline": "2027-01-04",
    "found": "2026-12-11",
    "field": "Quantum",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTY335",

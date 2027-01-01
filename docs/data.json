@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "telegram_url": "https://t.me/SopanAlerts",
   "pro_url": null,
   "sources": [
@@ -804,7 +804,8 @@
    "deadline": "2027-01-05",
    "found": "2026-12-04",
    "field": "Condensed matter",
-   "region": "UK"
+   "region": "UK",
+   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTV840",
@@ -1006,28 +1007,6 @@
    "found": "2026-11-19",
    "field": "Physics",
    "region": "UK"
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP360",
-   "url": "https://www.jobs.ac.uk/job/DTP360/phd-studentship-matching-ultrasonic-simulations-to-experiment",
-   "title": "PhD Studentship: Matching Ultrasonic Simulations to Experiment",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2027-01-01",
-   "found": "2026-11-18",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
-  },
-  {
-   "id": "www.jobs.ac.uk/job/DTP364",
-   "url": "https://www.jobs.ac.uk/job/DTP364/phd-studentship-advanced-ultrasonic-detection-of-rail-foot-cracks",
-   "title": "PhD Studentship: Advanced Ultrasonic Detection of Rail Foot Cracks",
-   "source": "jobs.ac.uk Physics",
-   "deadline": "2027-01-01",
-   "found": "2026-11-18",
-   "field": "Physics",
-   "region": "UK",
-   "reminded": true
   },
   {
    "id": "www.jobs.ac.uk/job/DTQ938",
